@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 Rádio Maria Amélia da Conceição</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER COM LOGO DA ESCOLA -->
+    <header class="header">
+        <div class="logo-container">
+            <img src="logotipo.jpeg" alt="Logo Escola Maria Amélia da Conceição" class="logo">
+            <div class="radio-text">
+                <h1 class="radio-title">RÁDIO MARIA AMÉLIA DA CONCEIÇÃO</h1>
+                <p class="radio-subtitle"> </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- PLAYER PRINCIPAL -->
+    <main class="player-container">
+        <div class="player-card">
+            <div class="now-playing">
+                <i class="fas fa-play-circle"></i>
+                <span id="statusText">🔴 Parado</span>
+            </div>
+            
+            <div class="track-info">
+                <h2 id="currentTrack">Selecione uma estação</h2>
+                <p id="currentArtist">Rádio Maria Amélia da Conceição</p>
+            </div>
+
+            <!-- BOTÕES PRINCIPAIS -->
+            <div class="controls-main">
+                <button class="btn-control prev" id="prevBtn" title="Estação Anterior">
+                    <i class="fas fa-backward"></i>
+                </button>
+                <button class="btn-control play-pause" id="playPauseBtn" title="Play/Pause">
+                    <i class="fas fa-play" id="playIcon"></i>
+                </button>
+                <button class="btn-control next" id="nextBtn" title="Próxima Estação">
+                    <i class="fas fa-forward"></i>
+                </button>
+            </div>
+
+            <!-- PROGRESS BAR -->
+            <div class="progress-container">
+                <span class="time-current">00:00</span>
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <span class="time-duration">LIVE</span>
+            </div>
+
+            <!-- VOLUME -->
+            <div class="volume-container">
+                <i class="fas fa-volume-up" id="volumeIcon"></i>
+                <input type="range" id="volumeSlider" min="0" max="100" value="70">
+                <span id="volumeValue">70%</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- ESTAÇÕES DISPONÍVEIS -->
+    <section class="stations">
+        <h3><i class="fas fa-radio"></i> 📻 Estações Disponíveis</h3>
+        <div class="stations-grid" id="stationsGrid"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>🎓 Desenvolvido para Escola Maria Amélia da Conceição | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
